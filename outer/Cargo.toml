@@ -1,0 +1,10 @@
+[package]
+name = "outer"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+fail_build = ["inner/fail_build"]
+
+[dependencies]
+inner = { path = "../inner" }
